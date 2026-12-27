@@ -1,6 +1,7 @@
 HelloConsole
 ---
 [![azure](https://dev.azure.com/bunjee/HelloConsole/_apis/build/status/omega-gg.HelloConsole)](https://dev.azure.com/bunjee/HelloConsole/_build)
+[![build](https://github.com/omega-gg/HelloConsole/actions/workflows/build.yml/badge.svg)](https://github.com/omega-gg/HelloConsole/actions/workflows/build.yml)
 [![appveyor](https://ci.appveyor.com/api/projects/status/icchdtfxdhi32vmr?svg=true)](https://ci.appveyor.com/project/3unjee/HelloConsole)
 [![GPLv3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl.html)
 

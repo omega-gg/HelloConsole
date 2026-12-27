@@ -70,4 +70,5 @@ OTHER_FILES += 3rdparty.sh \
                LICENSE.md \
                AUTHORS.md \
                .azure-pipelines.yml \
+               .github/workflows/build.yml \
                .appveyor.yml \

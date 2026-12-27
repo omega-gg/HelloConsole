@@ -275,7 +275,7 @@ elif [ $1 = "macOS" ]; then
 
     cd -
 
-    codesign --force --deep --sign - deploy/$target.app
+    codesign --force --sign - deploy/*.dylib deploy/$target
 
 elif [ $1 = "linux" ]; then
 
